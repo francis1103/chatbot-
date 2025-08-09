@@ -1,0 +1,77 @@
+# =================================================================
+# General
+# =================================================================
+# Editor directories and files (for VSCode, JetBrains, etc.)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS-generated files (for macOS, Windows)
+.DS_Store
+Thumbs.db
+
+
+# =================================================================
+# Python / FastAPI Backend
+# =================================================================
+# Virtual environment folders
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache files and folders
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database file - VERY IMPORTANT
+# You do not want to commit your test data.
+chat.db
+*.sqlite
+*.sqlite3
+
+# Secrets file - CRITICAL TO IGORNORE
+# This prevents your API keys from being uploaded to GitHub.
+.env
+api.env
+*.env.local
+*.env.*.local
+
+# Build and testing artifacts
+.pytest_cache/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+
+# =================================================================
+# Node.js / React Frontend
+# =================================================================
+# Log files
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node dependencies - VERY IMPORTANT
+# This folder is massive and can be recreated with `npm install`.
+node_modules/
+
+# Build output from Vite
+dist/
+dist-ssr/
+build/
+.vite/
+
+# Local environment variables for frontend
+.env.local
+.env.*.local

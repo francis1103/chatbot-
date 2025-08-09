@@ -1,0 +1,19 @@
+@import url('https://raw.githubusercontent.com/PrismJS/prism-themes/master/themes/prism-one-dark.css');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #4a5568; /* gray-700 */
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #718096; /* gray-600 */
+}
